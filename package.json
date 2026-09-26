@@ -1,0 +1,1 @@
+{"name":"4eyes","version":"1.0.0","private":true,"type":"module","scripts":{"start":"node server.mjs","setup":"node setup.mjs","test":"node --test"},"engines":{"node":">=20"}}

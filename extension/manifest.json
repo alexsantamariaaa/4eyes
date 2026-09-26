@@ -1,0 +1,1 @@
+{"manifest_version":3,"name":"4eyes","version":"1.0.0","description":"A second set of eyes for suspicious pages and links.","permissions":["activeTab","scripting","storage"],"host_permissions":["http://127.0.0.1:8787/*"],"action":{"default_title":"4eyes — inspect this page","default_popup":"popup.html"}}
