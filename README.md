@@ -24,7 +24,7 @@ The AI second look reads limited page details and explains a possible trick. It 
 
 The extension can outline password fields and misleading links on the page. If it recognizes one of the supported organizations, it can open that organization's website from a small fixed list. AI does not choose that destination.
 
-## How to start on my Mac
+## How to start on Mac
 
 You only need Node.js 20 or later and Google Chrome. There are no extra packages to install. You do not need Python.
 
