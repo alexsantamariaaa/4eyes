@@ -147,8 +147,6 @@ That is how I want this to answer Microsoft's “What's Missing?” prompt. The 
 
 This is a student prototype, not a replacement for a browser's security tools. It can miss scams and flag real sites. The domain list is small. Some real companies use other domains. An HTTPS connection does not prove a site is trustworthy. A low result is not a guarantee.
 
-I used ChatGPT to help plan the project, generate code, work through errors and write setup instructions. I am learning how each part works so I can explain it myself.
-
 The 12 automated tests cover local checks, privacy cleanup and simulated AI responses. The server routes and error responses were also checked. The development environment could not install Chrome, so the final browser flow still needs to be checked on my laptop. A live AI response needs my own API key. Run the tests with:
 
 ```bash
